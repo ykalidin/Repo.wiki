@@ -28,7 +28,7 @@ Your TIBCO BusinessEvents application deployed on a cloud platform can use globa
    For example \(for Linux\):
 
    ```
-   build_app_image.sh -l /home/user/tibco/installers -a /home/user/app -r fd:latest **--gv-providers "consul"**
+   build_image.sh -i app -s /home/user/tibco/installers -a /home/user/app -t fd:latest **--gv-providers "consul"**
    ```
 
    For more information on `build_app_image` script, see [Building TIBCO BusinessEvents Application Docker Image](Building%20TIBCO%20BusinessEvents%20Application%20Docker%20Image).
