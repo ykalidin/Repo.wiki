@@ -8,7 +8,7 @@
     * [Build](Building-RMS-Docker-Image)
     * [Run](Running%20RMS%20in%20Docker)
   * [TEA](Building%20TIBCO%20BusinessEvents%20Enterprise%20Administrator%20Agent%20Docker%20Image)
-  * [BE App to use Global Variables from consul](Setting%20Up%20the%20Application%20to%20Use%20Global%20Variables%20from%20Consul)
+  * [BE App to use Global Variables](Setting%20Up%20the%20Application%20to%20Use%20Global%20Variables)
   * [Docker run](Docker%20Run%20Command%20Reference)
   * [Multihost Clustering on AWS EC2 Using Docker](Setting-Up-BusinessEvents-Multihost-Clustering-on-Amazon-EC2-Instances-Using-Docker)
 * [Kubernetes](Kubernetes)
