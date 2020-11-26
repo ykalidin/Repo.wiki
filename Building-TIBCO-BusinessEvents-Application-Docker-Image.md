@@ -88,7 +88,7 @@ See [Preparing for TIBCO BusinessEvents Containerization](Before-You-Begin#prepa
     ```
 **Note:** For the Windows platform, use `build_image.bat` script and enclose all arguments in double quotes \("\).
 
-  Download the S2i toolkit from [here](https://github.com/openshift/source-to-image/releases). Next we provide application source to s2i to create an assembled image of the previously created builder image.
+  Download the S2i toolkit from [here](https://github.com/openshift/source-to-image#installation). Next we provide application source to s2i to create an assembled image of the previously created builder image.
   
   **Syntax:**
 
