@@ -90,14 +90,26 @@ Following environment variables are applicable for this GV provider type:
 * BE_APP_NAME - App name created in the Consul
 * APP_CONFIG_PROFILE - Profile created in the Consul
 
-For more details about the Consul server environment variables and other options available with the docker run command, see [Docker Run Command Reference](Docker%20Run%20Command%20Reference).
-
 Sample run:
 ```sh
 docker run \
--e CONSUL_SERVER_URL=<SERVER_URL> \
--e BE_APP_NAME=FraudDetection \
--e APP_CONFIG_PROFILE=default \
+-e "CONSUL_SERVER_URL=http://consul:8500" \
+-e "BE_APP_NAME=FraudDetection" \
+-e "APP_CONFIG_PROFILE=default" \
+-p 8108:8108 --name=fdconsul fdconsul:latest
+```
+Sample run(Secured Consul Server):
+
+The `CONSUL_CACERT`, `CONSUL_CLIENT_CERT`, and `CONSUL_CLIENT_KEY` environment variables are only required for the secured Consul server.
+
+```sh
+docker run \
+-e "CONSUL_SERVER_URL=http://consul:8500" \
+-e "BE_APP_NAME=FraudDetection" \
+-e "APP_CONFIG_PROFILE=default" \
+-e "CONSUL_CACERT=/opt/tibco/be/ext/consul-agent-ca.pem" \
+-e "CONSUL_CLIENT_CERT=/opt/tibco/be/ext/dc1-cli-consul-0.pem" \
+-e "CONSUL_CLIENT_KEY=/opt/tibco/be/ext/dc1-cli-consul-0-key.pem" \
 -p 8108:8108 --name=fdconsul fdconsul:latest
 ```
 
